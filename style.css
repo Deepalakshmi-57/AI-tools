@@ -1,0 +1,372 @@
+body{
+    border: 5px solid black;
+    background-color: mintcream;
+}
+button{
+    background-color: blueviolet;
+    cursor: pointer;
+}
+.chatbots{
+    height: 550px;
+    width: 1200px;
+    margin: 10px;
+    border: 10px solid palevioletred;
+    padding: 10px;
+}
+.chatgpt{
+    height: 300px;
+    width: 280px;
+    margin: 20px;
+    padding: 15px;
+    border: 3px solid rgb(205, 120, 50);
+    display: inline-block;
+}
+.googlegemini{
+    height: 380px;
+    width: 280px;
+    margin: 40px;
+    padding:20px;
+    border: 3px solid rgb(205, 120, 50);
+    display: inline-block;
+}
+.claude{
+    height: 380px;
+    width: 250px;
+    margin: 40px;
+    padding: 15px;
+    border: 3px solid rgb(205, 120, 50);
+    display: inline-block;
+}
+.coding{
+    height: 500px;
+    width: 1200px;
+    margin: 10px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.GitHubCopilot{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(50, 122, 205);
+    padding: 20px;
+    display: inline-block;
+}
+.GrokBuild{
+    height: 200px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(50, 112, 205);
+    padding: 20px;
+    display: inline-block;
+}
+.Replit{
+    height: 250px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(50, 112, 205);
+    padding: 20px;
+    display: inline-block;
+}
+.Images{
+    height: 550px;
+    width: 1200px;
+    margin: 20px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.midjourney{
+    height: 290px;
+    width: 250px;
+    margin: 50px;
+    padding: 15px;
+    border: 3px solid yellowgreen;
+    display: inline-block;
+}
+.adobefirefly{
+    height: 320px;
+    width: 250px;
+    margin: 40px;
+    padding:15px;
+    border: 3px solid yellowgreen;
+    display: inline-block;
+}
+.ideogram{
+    height: 330px;
+    width: 250px;
+    margin: 50px;
+    padding: 15px;
+    border: 3px solid yellowgreen;
+    display: inline-block;
+}
+.video{
+    height: 550px;
+    width: 1200px;
+    margin: 20px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.runway{
+    height: 320px;
+    width: 250px;
+    margin: 50px;
+    padding: 15px;
+    border: 3px solid rgb(205, 138, 50);
+    display: inline-block;
+}
+.synthesia{
+    height: 300px;
+    width: 250px;
+    margin: 40px;
+    padding:20px;
+    border: 3px solid rgb(205, 138, 50);
+    display: inline-block;
+}
+.heygen{
+    height: 330px;
+    width: 250px;
+    margin: 50px;
+    padding: 15px;
+    border: 3px solid rgb(205, 138, 50);
+    display: inline-block;
+}
+.writing{
+    height: 550px;
+    width: 1200px;
+    margin: 20px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.grammarly{
+    height: 320px;
+    width: 250px;
+    margin: 50px;
+    padding: 15px;
+    border: 3px solid rgb(255, 0, 85);
+    display: inline-block;
+}
+.quillbot{
+    height: 300px;
+    width: 250px;
+    margin: 40px;
+    padding:20px;
+    border: 3px solid rgb(255, 0, 85);
+    display: inline-block;
+}
+.deepl{
+    height: 320px;
+    width: 250px;
+    margin: 50px;
+    padding: 15px;
+    border: 3px solid rgb(255, 0, 85);
+    display: inline-block;
+}
+.research{
+    height: 550px;
+    width: 1200px;
+    margin: 20px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.elicit{
+    height: 310px;
+    width: 250px;
+    margin: 50px;
+    padding: 15px;
+    border: 3px solid rgb(186, 219, 112);
+    display: inline-block;
+}
+.notebook{
+    height: 300px;
+    width: 250px;
+    margin: 40px;
+    padding:20px;
+    border: 3px solid rgb(186, 219, 112);
+    display: inline-block;
+}
+.perplexity{
+    height: 310px;
+    width: 250px;
+    margin: 50px;
+    padding: 15px;
+    border: 3px solid rgb(186, 219, 112);
+    display: inline-block;
+}
+.presentation{
+    height: 550px;
+    width: 1200px;
+    margin: 20px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.gamma{
+    height: 330px;
+    width: 350px;
+    margin: 70px;
+    padding: 15px;
+    border: 3px solid rgb(205, 138, 50);
+    display: inline-block;
+}
+.beautiful{
+    height: 300px;
+    width: 300px;
+    margin: 60px;
+    padding:20px;
+    border: 3px solid rgb(205, 138, 50);
+    display: inline-block;
+}
+.audio{
+    height: 550px;
+    width: 1200px;
+    margin: 10px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.elevenlabs{
+    height: 320px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid yellow;
+    padding: 20px;
+    display: inline-block;
+}
+.descript{
+    height: 320px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid yellow;
+    padding: 20px;
+    display: inline-block;
+}
+.suno{
+    height: 320px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid yellow;
+    padding: 20px;
+    display: inline-block;
+}
+.automation{
+    height: 550px;
+    width: 1200px;
+    margin: 10px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.zapier{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(50, 122, 205);
+    padding: 20px;
+    display: inline-block;
+}
+.make{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(50, 112, 205);
+    padding: 20px;
+    display: inline-block;
+}
+.n8n{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(50, 112, 205);
+    padding: 20px;
+    display: inline-block;
+}
+.education{
+    height: 550px;
+    width: 1200px;
+    margin: 10px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.khanmigo{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(205, 50, 102);
+    padding: 20px;
+    display: inline-block;
+}
+.quizlet{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(205, 50, 102);
+    padding: 20px;
+    display: inline-block;
+}
+.duolingo{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(205, 50, 102);
+    padding: 20px;
+    display: inline-block;
+}
+.design{
+    height: 550px;
+    width: 1200px;
+    margin: 10px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.canva{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(50, 122, 205);
+    padding: 20px;
+    display: inline-block;
+}
+.figma{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(50, 112, 205);
+    padding: 20px;
+    display: inline-block;
+}
+.uizard{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid rgb(50, 112, 205);
+    padding: 20px;
+    display: inline-block;
+}
+.productivity{
+    height: 500px;
+    width: 1200px;
+    margin: 10px;
+    border: 10px solid palevioletred;
+    padding: 15px;
+}
+.notion{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid blueviolet;
+    padding: 20px;
+    display: inline-block;
+}
+.microsoft{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid blueviolet;
+    padding: 20px;
+    display: inline-block;
+}
+.otter{
+    height: 300px;
+    width: 250px;
+    margin: 50px;
+    border: 3px solid blueviolet;
+    padding: 20px;
+    display: inline-block;
+}
